@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f3">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="拾忆 MemoWatch 是一款适用于 Wear OS 手表和 Android 手机的录音日记。手表在本地检测人声，手机回听和整理，可选择用个人 Google Drive 备份。">
+  <title>拾忆 MemoWatch · 手表录音日记</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="brand" href="./"><img src="assets/mark.svg" width="42" height="42" alt="">拾忆 <span>MemoWatch</span></a>
+    <nav aria-label="主导航"><a class="wide" href="#guide">使用指南</a><a class="wide" href="#drive">云端备份</a><a href="privacy.html">隐私政策 <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <div class="overline"><i></i> WEAR OS &nbsp; / &nbsp; ANDROID</div>
+        <h1 id="headline">抬腕记录，<br><em>随时回听。</em></h1>
+        <p>拾忆是一款手表录音日记。用手表留住说出口的想法，在手机上回听、做标记，或把一句话记成待办。</p>
+        <div class="links"><a class="pill" href="#guide">了解使用方式 <span aria-hidden="true">↓</span></a><a class="textlink" href="privacy.html">查看隐私政策</a></div>
+      </div>
+      <figure class="scene">
+        <img class="coast" src="assets/coast.png" alt="阳光下，灯塔俯瞰海岸。拾忆手机端的时光插画。" width="1902" height="827">
+        <div class="watch"><img src="assets/watch-preview.png" width="432" height="432" alt="拾忆手表录音界面示例，带有暂停和标记按钮。"></div>
+        <figcaption>手表界面示例</figcaption>
+      </figure>
+    </section>
+    <section class="how" id="guide" aria-labelledby="steps">
+      <div class="eyeline"><h2 id="steps">从录音到回听</h2><span>本地使用无需登录</span></div>
+      <div class="steps">
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="6" width="20" height="20" rx="8"/><path d="m10 7 1-5h10l1 5M10 25l1 5h10l1-5M12 15v2m4-5v8m4-6v4"/></svg>
+          <h3>手表上开始录音</h3>
+          <p>先征得在场人员同意，再点「开始录音」。手表在本地检测人声，保留语音片段和短暂的前后环境声。随时可以暂停或结束。</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="2" width="18" height="28" rx="4"/><path d="M14 25h4m-5-15 7 5-7 5z"/></svg>
+          <h3>在「时光」里回听</h3>
+          <p>用已配对的 Android 手机接收录音。按日期回听，跳到手表上标记的位置，再给这段录音加上标题、收藏或待办。</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 25a6 6 0 0 1-1-12A10 10 0 0 1 24 11a7 7 0 0 1 1 14H6zM12 18l3 3 6-7"/></svg>
+          <h3>按需开启备份</h3>
+          <p>默认可只在设备上保存。想换机后找回录音时，可以在手机「我的」里连接个人 Google Drive，另行授权手表直接上传。</p>
+        </article>
+      </div>
+    </section>
+    <section class="backup" id="drive" aria-labelledby="google">
+      <div><div class="overline"><i></i> GOOGLE DRIVE</div><h2 id="google">备份到自己的云端硬盘</h2>
+      <p>连接后，拾忆会把已收到和新收到的手表录音备份至「我的云端硬盘 / MemoWatch / Audio」。你也可以将云端录音取回手机。手动导入的文件仅在本机保存。</p></div>
+      <div><h3>为什么需要文件访问权限？</h3>
+      <p>拾忆使用 <code>drive.file</code> 权限创建备份目录，上传、核对和取回应用创建或你明确授权的文件。你可以在「我的」里断开授权，已有的云端录音会保留。</p>
+      <a class="textlink" href="privacy.html">了解数据使用和删除方式 <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>拾忆 MemoWatch</span><a href="privacy.html">隐私政策</a><a href="privacy.html#contact">联系与支持</a></footer>
+</body>
+</html>

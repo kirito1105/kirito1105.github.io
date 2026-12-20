@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f3">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="了解拾忆 MemoWatch 如何处理手表录音、配对信息和 Google Drive 中的文件，以及如何停止录音、撤销授权和管理副本。">
+  <title>隐私政策 · 拾忆 MemoWatch</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap bar">
+    <a class="brand" href="./"><img src="assets/mark.svg" width="42" height="42" alt="">拾忆 <span>MemoWatch</span></a>
+    <nav aria-label="主导航"><a href="./">返回首页</a><a class="wide" href="#contact">联系与支持</a></nav>
+  </header>
+  <main class="wrap policy">
+    <div class="policyhead">
+      <div class="overline"><i></i> MEMOWATCH &nbsp; / &nbsp; PRIVACY</div>
+      <h1>拾忆隐私政策</h1>
+      <p>更新于 2026 年 12 月 21 日 · 适用于拾忆 MemoWatch 手表端与手机端</p>
+    </div>
+    <div class="reading">
+      <nav class="toc" aria-label="隐私政策目录">
+        <a href="#record">01　设备上的数据</a><a href="#cloud">02　Google Drive</a>
+        <a href="#protection">03　传输与保护</a><a href="#retention">04　保存与删除</a>
+        <a href="#control">05　撤销授权</a><a href="#contact">06　联系与支持</a>
+      </nav>
+      <article class="bodycopy">
+        <p class="intro">你可以只在手表和手机上使用拾忆。只有在你授权后，拾忆才会把手表录音备份到你选择的 Google Drive。拾忆开发者没有用于接收这些录音的服务器。</p>
+        <section id="record">
+          <h2>01　设备上的数据</h2>
+          <p><strong>音频。</strong>请在取得在场人员同意后开始录音。你在手表上同意说明并授予麦克风权限后，录音期间麦克风会在后台持续采集音频，包括屏幕关闭时。人声检测在手表本地完成。保存的片段会包含短暂的前后环境声，也可能因误判包含其他声音。你可以暂停或结束录音。手机端无需麦克风权限。</p>
+          <p><strong>设备与记录信息。</strong>拾忆使用配对设备标识、名称、连接和录音状态、电量、文件名、录音时间、时长、标记及校验值来显示状态、同步录音和检查传输是否完整。标题、收藏、待办和提醒主要保存在手机。开启提醒后，系统通知可能显示待办内容。手动导入的音频保留在本机。</p>
+          <p><strong>运行记录。</strong>设备上的本地日志用于排查同步与录音故障，可能包含文件标识、设备状态和错误提示。手机日志按时间和大小轮换，手表日志按容量轮换。健康采集和诊断上传默认关闭。若版本和设备支持并经你开启，健康功能可能处理心率、活动及睡眠状态，启用的相关上传会将相应记录发送至你授权的云盘。</p>
+        </section>
+        <section id="cloud">
+          <h2>02　Google Drive 的访问与使用</h2>
+          <p>授权时由 Google 处理账号登录。拾忆使用 <code>drive.file</code> 权限访问由本应用创建或你明确授予访问权限的文件。拾忆可读取所连接账号的电子邮件地址、显示名称或账号标识，以便识别备份目标。拾忆不要求你向应用提供 Google 账号密码。</p>
+          <p>连接后，已接收和新接收的手表录音会备份到「我的云端硬盘 / MemoWatch / Audio」。拾忆使用文件和目录标识、名称、时间、大小、文件类型和校验值来定位备份、避免重复传输、核对完整性及取回音频。你单独确认手表直传后，配对手表可获得云盘授权并在联网时独立上传。</p>
+          <p>拾忆仅使用 Google 用户数据提供上述用户可见的功能，遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API 服务用户数据政策</a>及其有限使用要求。拾忆不出售这些数据，不用于广告、用户画像或训练通用人工智能模型。</p>
+        </section>
+        <section id="protection">
+          <h2>03　传输、共享与保护</h2>
+          <p>手表和手机通过 Wear OS 配对通道或你确认的蓝牙连接传送数据。手动蓝牙传送只用于录音，不传递云盘授权。应用通过 HTTPS 与 Google 服务通信。授权信息使用设备密钥库保护的加密存储，录音保存在应用专用目录。请设置设备锁屏并妥善保管导出文件。</p>
+          <p>云端副本由 Google 在你选择的账号内保存，受该账号的共享设置及 <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google 隐私权政策</a>约束。主动导出录音时，文件会交给你选择的位置或应用。拾忆不把录音或授权凭据发送给开发者、广告商或分析平台。</p>
+        </section>
+        <section id="retention">
+          <h2>04　保存期限与删除方法</h2>
+          <p><strong>设备副本。</strong>未确认备份成功的手表录音默认保留。云端确认后，手表缓存通常保留至少 24 小时，手机缓存至少 7 天，后台清理可能延迟。手机收藏的文件、手动导入的文件不纳入自动缓存清理。应用可保留条目和校验记录供后续同步。</p>
+          <p><strong>本机清理。</strong>可在录音详情中移除支持清理的本机副本。清除应用数据或卸载会移除该设备上的应用私有数据，包括可能没有备份的内容。请先导出重要录音，单独检查已配对设备及自行导出的副本。</p>
+          <p><strong>云端清理。</strong>拾忆不会自动删除云端录音。断开授权或清理本机缓存不会删除 Google Drive 中的文件。可以在 Google Drive 中进入 <code>MemoWatch/Audio</code>，将指定文件移到回收站，再按需管理回收站。若设备中仍有待上传的相同文件，请先停止相关同步，避免再次上传。</p>
+        </section>
+        <section id="control">
+          <h2>05　停止录音与撤销授权</h2>
+          <p>在手表点「结束录音」或在系统设置撤销麦克风权限，即可停止采集。手机「我的 → 断开云盘授权」会清除手机凭据，并尝试撤销共享授权及通知手表。离线手表需要单独检查「同步与设置 → 解除手表授权」。</p>
+          <p>你也可以随时在 <a href="https://myaccount.google.com/connections" rel="noopener noreferrer">Google 账号的第三方连接</a> 中撤销对应用的授权。撤销后，需重新授权才能继续使用相关云端功能。</p>
+        </section>
+        <section id="contact">
+          <h2>06　联系与支持</h2>
+          <p>隐私与数据请求请使用 Google 授权页面中本应用列出的支持邮箱。请勿在公开渠道提交录音、个人邮箱、授权码、客户端密钥或令牌。若数据处理方式变化，拾忆会在本页更新说明及日期。</p>
+          <p>本说明网站由 GitHub Pages 托管，不嵌入广告或分析脚本。网站访问由托管方按照 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub 隐私声明</a>处理。这个网站不接收手表或手机中的录音。</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap"><span>拾忆 MemoWatch</span><a href="./">返回首页</a><a href="#top">回到页首 ↑</a></footer>
+</body>
+</html>
